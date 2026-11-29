@@ -2,7 +2,7 @@
 
 ## Network diagram
 
-```mermaid
+
 flowchart TD
     Internet((Internet)) --> Router["Router / Gateway<br/>192.168.10.1"]
     Router --> Switch["Switch<br/>192.168.10.2"]
@@ -15,7 +15,7 @@ flowchart TD
     AP -.-> Laptops["Laptops and phones<br/>DHCP"]
 ```
 
-*Diagram written in Mermaid, which GitHub renders automatically. A drawn version can be added as `network-diagram.png`.*
+
 
 ## Network summary
 
