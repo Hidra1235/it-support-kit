@@ -2,7 +2,7 @@
 
 ## Network diagram
 
-
+```mermaid
 flowchart TD
     Internet((Internet)) --> Router["Router / Gateway<br/>192.168.10.1"]
     Router --> Switch["Switch<br/>192.168.10.2"]
@@ -14,7 +14,6 @@ flowchart TD
     Switch --> PC3["PC 3<br/>DHCP"]
     AP -.-> Laptops["Laptops and phones<br/>DHCP"]
 ```
-
 
 
 ## Network summary
