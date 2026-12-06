@@ -36,7 +36,7 @@ BrightPath Consulting is a fictional 15-person consulting firm with one office. 
 ## Progress
 
 - [x] Day 1: Repo setup, network documentation
-- [ ] Day 2: Troubleshooting guides
+- [x] Day 2: Troubleshooting guides
 - [ ] Day 3: Admin checklists and permissions plan
 - [ ] Day 4: Security policy
 - [ ] Day 5: Virtual machine lab
